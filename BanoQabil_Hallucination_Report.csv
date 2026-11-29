@@ -1,0 +1,2 @@
+Question,Answer,Sources,Evaluation status,Hallucination,Evaluation reason
+Run notebook test question,Pending execution,,NOT RUN,Not evaluated,This is a placeholder. Run notebook cells 11-13 to generate actual test results.
